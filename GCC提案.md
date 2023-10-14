@@ -95,13 +95,6 @@ How do you aim to be sustainable after the grant? Alternatively, tell us why thi
 我们会在普朗克社区的其他项目中找些活干。
 
 
-## Have you applied for or received other funding?
-
-If so, where else did you get funding from?
-
-我们翻译计划的预算是直接由 Remix 团队捐赠的。详情可以这个链接进去看 -- [翻译计划](./翻译计划.md)
-
-
 
 ## How did you hear about the GCC?
 
