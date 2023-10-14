@@ -2,12 +2,7 @@
 
 Tell us about yourself, your experience, and your motivations. Feel free to link to any biography pages, LinkedIn pages, etc.
 
-| 名字  | 介绍                                                         | 初始契机                                                     | Github                                                       |
-| ----- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| DJQ   | 项目发起人，7年前端，同时也有 nodejs 和 solidity 的开发经验。PM+全栈技术支持，给项目兜底的，有派不出去的活都是我来干。 | 一开始只是想实现远程办公。因为以太坊生态中远程岗位比较多，所以我就想在 Remix 项目里做点贡献，给自己的简历加点分。后来做着做着发现我可以自己搞个项目来做，然后就做了。 | [drafish (github.com)](https://github.com/drafish)           |
-| Mocca | 工作前五年都在做AI，NLP这块。后来开始做合约（有两年的经验）、后端开发（有三年的经验， 后端主要是python和js/ts这套。目前负责翻译 Remix 的文档和教程。后面会参与制作 Remix 教学视频。 | mocca 也有远程办公的诉求。一直潜伏在普朗克社区，没找到合适的事情来做，直到看到了 RCC 。因为 mocca 本身就是 Remix 用户，对 RCC 也感兴趣，所以就加入了 RCC。 | [gongzishuye (舒夜) (github.com)](https://github.com/gongzishuye) |
-| Rory  | 10年軟體工程師，也有帶小團隊經驗，平凡的土狗打工仔，尚未開始研究區塊鏈時，做接很多小案（電商、手機、ERP…)，技術線較為雜亂，通常是有活就做。開始接觸 Web3 對 Dao 的工具很有興趣去年開始參與 SeeDao 才明白很多合作的方式，和自己的不足，能與大家一起建設，與研究輸出，共同成長。 | Rory 是普朗克的兼职前端。对用vscode插件实现 Remix 功能很感兴趣。目前还没做什么具体的工作，但项目周会一直在参加。以后应该会参与vscode插件开发。 | [0xRory (0xRory) (github.com)](https://github.com/0xRory)    |
-
+https://github.com/PlanckerLabs/remix-cc/wiki/团队信息
 
 
 ## Project category
@@ -26,7 +21,7 @@ Remix Chinese Community （缩写叫 RCC ，原名 Remix China）
 
 Github, Radicle, etc.
 
-https://github.com/PlanckerLabs/remix-china
+https://github.com/PlanckerLabs/remix-cc
 
 ## Previous work
 
