@@ -130,3 +130,4 @@ RCC 是普朗克社区的项目。项目组成员都是在普朗克社区领 CBI
 ## Application records
 
 - 2023 Q3 https://github.com/PlanckerLabs/remix-cc/discussions/90
+- 2023 Q4 https://github.com/PlanckerLabs/remix-cc/discussions/91
