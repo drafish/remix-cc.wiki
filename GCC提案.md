@@ -81,6 +81,12 @@ How do you aim to be sustainable after the grant? Alternatively, tell us why thi
 
 预计商业计划会产生一定的利润，可以覆盖掉一部分项目成本。再成功一点的话，可能可以覆盖掉全部的成本，那个时候就不需要 grants ，也不需要普朗克兜底了。我们自己就能实现收支平衡，可持续发展。
 
+
+## If you didn't work on this project, what would you work on instead?
+
+我们会在普朗克社区的其他项目中找些活干。
+
+
 ## Have you applied for or received other funding?
 
 If so, where else did you get funding from?
