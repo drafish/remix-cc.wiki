@@ -23,6 +23,14 @@ Github, Radicle, etc.
 
 https://github.com/PlanckerLabs/remix-cc
 
+## What is the project?
+
+Describe the main concept and components of the proposed work.
+
+1. 把 Remix 项目全面中文化，并且组建中文的自媒体和交流群，帮助中文用户更好地使用 Remix
+2. 把中文社区碰到的问题反馈给官方，并且协助他们解决。这样其他非英语语种的社区会发展的更加顺利
+3. 做一些研究性的探索，帮助 Remix 突破目前的技术瓶颈
+
 ## Why is your project important?
 
 How do you know people need what you're making? Why is this project important for your target demographic/problem area?
